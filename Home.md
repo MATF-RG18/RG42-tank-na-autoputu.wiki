@@ -44,5 +44,5 @@ Week 1: https://imgur.com/8EutRJ0
     I want pixel by pixel movement instead of "teleport" from spot to spot.
     Try to add text on screen with how many cars were crushed.
 ### State of game during week 2:
-Week 2: https://imgur.com/pD2rCoe
+Week 2: [GIF state of game](https://cdn.discordapp.com/attachments/227123734966697984/513369813834399755/crushem.gif)
 
