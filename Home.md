@@ -46,3 +46,26 @@ Week 1: https://imgur.com/8EutRJ0
 ### State of game during week 2:
 Week 2: [GIF state of game](https://cdn.discordapp.com/attachments/227123734966697984/513369813834399755/crushem.gif)
 
+## Week 3 report: 
+### This week work:
+    During week 3 more of code fixing was done.
+    Added base model of box, so its base model for all cars, tank etc instead of individually.
+    It will depend on future plans and ideas on how this will be used or will it be rewritten.
+    Added lighting functions that are coloring everything in world. For now ill keep coloring with light. 
+    Also removed old Color3f functions.
+    Added score of crushed vehicles on top of screen as bitmap.
+    Didn't do everything from last week wishes.
+### Plan for next week:  
+    Plan here is for next week, but also weeks after.
+    Possibly more fixes in code organization.
+    Add sun, moon and stars, that will rotate in day/night sequence.
+    Need to add different light for those 3 objects.
+    Need to fix source of light on that sun as well-Compare with current situation and fix current lighting then.
+    Fix some of TODO and check ? comments.
+    Probably work for week 4:
+    Try to show that tank is actually moving - side objects. 
+    Delta movement of cars/tank to make it seem more real than what it is now. 
+    I want pixel by pixel movement instead of "teleport" from spot to spot.
+    Try to make collision effects.
+### State of game during week 3:
+Week 3: 
