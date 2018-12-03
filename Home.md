@@ -68,4 +68,4 @@ Week 2: [GIF state of game](https://cdn.discordapp.com/attachments/2271237349666
     I want pixel by pixel movement instead of "teleport" from spot to spot.
     Try to make collision effects.
 ### State of game during week 3:
-Week 3: 
+Week 3: https://imgur.com/a/27OhSNO
