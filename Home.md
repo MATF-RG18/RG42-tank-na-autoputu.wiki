@@ -69,3 +69,20 @@ Week 2: [GIF state of game](https://cdn.discordapp.com/attachments/2271237349666
     Try to make collision effects.
 ### State of game during week 3:
 Week 3: https://imgur.com/a/27OhSNO
+
+## Week 4 report: 
+### This week work:
+    Added 1 more layer and barrel to tank. It will be improved in upcoming weeks.
+    Added side road texture. Will think about what other objects will be like, will I add more textures or no.
+    Added sun rotating around road, with proper lights. Fixed day/night swap according to it.
+    Proper tank movement.
+    AABB collision of tank-cars.
+    Fixed some TODO comments. Got in new ones, that don't really need fixing, but in my preference they will be fixed eventually.
+### Plan for next week:  
+    Add on mouse rotation of top part of tank.
+    Add bullets shooting towards cars and killing cars.
+    Add ways to lose game. As mines on road or similar.
+    Maybe add some more side road objects for sake of better look.
+    If time allows, fix TODO comments.
+### State of game during week 4:
+Week 4: Clone project to try game.
