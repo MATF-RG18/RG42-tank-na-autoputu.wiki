@@ -90,8 +90,7 @@ Week 4: Clone project to try game.
 ## Week 5 report: 
 ### This week work:
     On mouse turret rotation.
-    On mouse shooting bullet. Only 1 as planned(if more, game will be easy). Bullet flies in direction of where turret 
-is pointing and not towards mouse(also as planned).
+    On mouse shooting bullet. Only 1 as planned(if more, game will be easy). Bullet flies in direction of where turret is pointing and not towards mouse(also as planned).
     AABB collision of bullet and cars.
     Added shields for cars that are either not there, half visible, or fully visible(way to lose game).
     Fixed some TODO comments, have new ones. 
