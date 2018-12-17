@@ -86,3 +86,22 @@ Week 3: https://imgur.com/a/27OhSNO
     If time allows, fix TODO comments.
 ### State of game during week 4:
 Week 4: Clone project to try game.
+
+## Week 5 report: 
+### This week work:
+    On mouse turret rotation.
+    On mouse shooting bullet. Only 1 as planned(if more, game will be easy). Bullet flies in direction of where turret 
+is pointing and not towards mouse(also as planned).
+    AABB collision of bullet and cars.
+    Added shields for cars that are either not there, half visible, or fully visible(way to lose game).
+    Fixed some TODO comments, have new ones. 
+    Fixed how light works around objects.
+### Plan for next week:  
+    Side objects to make game look nicer. Maybe some lamps with direction light.
+    Fix car spawn points in some way. Its not terrible now, but can be better.
+    Some shading maybe.
+    Fix any TODO comments that are left.
+    Refactor some functions into one with different parameters, instead having one function for each thing individually.
+    Any potential idea that comes up to make game better.
+### State of game during week 5:
+Week 5: Clone project to try game.
