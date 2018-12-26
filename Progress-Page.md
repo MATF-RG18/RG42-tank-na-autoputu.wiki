@@ -104,3 +104,14 @@ Week 4: Clone project to try game.
     Any potential idea that comes up to make game better.
 ### State of game during week 5:
 Week 5: Clone project to try game.
+
+## Week 6 report: 
+### This week work:
+    Worked on cleaning code.
+    Added fences on side of road.
+    A lot of functions reformatting.
+    A lot of code reformatting.
+    Fixed car spawns. 
+    Some small lighting work.
+### State of game during week 6:
+Week 6: Clone project to try game.
